@@ -1,0 +1,151 @@
+!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diana Shop - Glow With Me</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf7fc;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #f4e9ff;
+            color: #4b0082;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px;
+            gap: 30px;
+        }
+
+        .product-image {
+            background: linear-gradient(135deg, #e4d4ff, #f1e5ff);
+            border-radius: 20px;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-image img {
+            width: 200px;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .product-info {
+            max-width: 400px;
+        }
+
+        h2 {
+            color: #4b0082;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            color: #7a00cc;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .cart {
+            margin-top: 10px;
+        }
+
+        input[type="number"] {
+            width: 50px;
+            padding: 5px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #b57aff;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #a065ff;
+        }
+
+        footer {
+            background-color: #f4e9ff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #4b0082;
+            margin-top: 30px;
+        }
+
+        .about {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 0 30px 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Diana Shop</h1>
+        <p>Glow With Me — Skincare Ungu Muda</p>
+    </header>
+
+    <main>
+        <div class="product-image">
+            <!-- Ganti src sesuai nama gambar kamu -->
+            <img src="img/poto produk.jpg" alt="Glow With Me Skincare">
+        </div>
+
+        <div class="product-info">
+            <h2>Glow With Me</h2>
+            <p class="price">Rp 300.000</p>
+            <p>
+                Glow With Me adalah produk skincare berwarna ungu muda dengan kualitas premium dari Diana Shop.
+                Membantu menjaga kelembapan kulit wajah dan membuat kulit tampak lebih cerah serta segar.
+                Dikemas dalam botol 130 ml dengan desain elegan seperti sabun muka pada umumnya.
+            </p>
+            <div class="cart">
+                <label for="jumlah">Jumlah:</label>
+                <input type="number" id="jumlah" min="1" value="1">
+                <button>Tambah ke Keranjang 🛒</button>
+            </div>
+        </div>
+    </main>
+
+    <section class="about">
+        <h3>Tentang Diana Shop</h3>
+        <p>
+            Diana Shop menyediakan berbagai produk skincare dengan fokus pada kualitas, kemasan estetik, dan kenyamanan kulit.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2025 Diana Shop - Diyanatul Fauziyah</p>
+    </footer>
+</body>
+</html>
